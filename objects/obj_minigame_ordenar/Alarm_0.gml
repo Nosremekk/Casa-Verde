@@ -1,0 +1,1 @@
+IniciarTransicao(rm_jogo);

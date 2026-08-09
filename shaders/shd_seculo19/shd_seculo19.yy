@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_seculo19",
+  "name":"shd_seculo19",
+  "parent":{
+    "name":"CasaVerde",
+    "path":"CasaVerde.yyp",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

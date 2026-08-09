@@ -1,0 +1,1 @@
+atualiza_musica_da_sala();
