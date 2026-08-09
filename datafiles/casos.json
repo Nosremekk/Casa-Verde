@@ -19,13 +19,13 @@
   ],
 
   "pool_tristeza": [
-    { "denuncia": "Chora todos os dias ao ver o sol se pôr, como se fosse a última vez.", "pergunta": "Por que tanto choro com um evento de todo dia?", "resposta": "Porque um dia será mesmo o último, doutor." },
-    { "denuncia": "Recusa-se a terminar os livros que lê, alegando que assim os personagens não morrem.", "pergunta": "Por que os livros ficam sempre por terminar?", "resposta": "Pois dessa forma ninguém morre lá dentro." },
-    { "denuncia": "Visita o cemitério e conversa com túmulos de gente que nunca conheceu.", "pergunta": "Por que conversar com estranhos?", "resposta": "Pois os que conheço nãp me respondem mais" },
+    { "denuncia": "Chora todos os dias ao ver o sol se pôr.", "pergunta": "Por que tanto choro com um evento de todo dia?", "resposta": "Porque um dia será o último, doutor." },
+    { "denuncia": "Recusa-se a terminar os livros que lê.", "pergunta": "Por que os livros ficam sempre por terminar?", "resposta": "Pois dessa forma ninguém morre lá dentro." },
+    { "denuncia": "Visita o cemitério e conversa com túmulos de gente que nunca conheceu.", "pergunta": "Por que conversar com estranhos?", "resposta": "Pois os que conheço não me respondem mais" },
     { "denuncia": "Guarda numa caixa as cascas de frutas que já comeu há meses.", "pergunta": "Por que guardar cascas apodrecidas?", "resposta": "Não tenho coragem de jogar fora o que já foi bom." },
     { "denuncia": "Chora sempre que o sino da matriz bate meio dia.", "pergunta": "O que há nesse sino que causa tanto choro?", "resposta": "Era a hora em que minha mãe me chamava para comer." },
-    { "denuncia": "Devolveu três presentes de aniversário.", "pergunta": "Por que recusar presentes?", "resposta": "Prefiro ser esquecido do lembrado por caridade." },
-    { "denuncia": "Enterra pássaros mortos que encontra na rua, um a um, no próprio quintal.", "pergunta": "Por que sepultar aves desconhecidas?", "resposta": "Todos merecem um descansar digno." },
+    { "denuncia": "Devolveu três presentes de aniversário.", "pergunta": "Por que recusar presentes?", "resposta": "Prefiro ser esquecido do que lembrado por caridade." },
+    { "denuncia": "Enterra pássaros mortos que encontra na rua, um a um, no próprio quintal.", "pergunta": "Por que sepultar aves desconhecidas?", "resposta": "Todos merecem um descanso digno." },
     { "denuncia": "Escreve cartas de despedida toda semana e nunca as envia.", "pergunta": "Para quem são escritos tantos adeuses?", "resposta": "Um dia vai ser necessario, doutor" },
     { "denuncia": "Dorme no chão, dizendo não ter conquistado o direito ao conforto.", "pergunta": "Por que abrir mão da cama?", "resposta": "Ainda não fiz por onde merecer macio, doutor." },
     { "denuncia": "Chorou ao encontrar uma moeda velha.", "pergunta": "Uma moeda comove tanto assim?", "resposta": "O rosto cravado nela me lembra de um parente." },
@@ -33,7 +33,7 @@
     { "denuncia": "Chora baixinho ao ouvir crianças cantando na escola vizinha.", "pergunta": "O canto infantil causa esse desconforto?", "resposta": "Eu cantava aquilo também." },
     { "denuncia": "Recusa-se a trocar de roupa há uma semana, alegando que a peça 'ainda guarda o cheiro de alguém'.", "pergunta": "Por que insistir em vestir a mesma roupa suja?", "resposta": "Porque, quando eu lavar, o cheiro vai embora de vez." },
     { "denuncia": "Chora em praça pública toda vez que percebe alguém observando.", "pergunta": "As lágrimas somem assim que ninguém mais observa. Como se explica isso?", "resposta": "Chorar sem plateia não comove ninguém, doutor." },
-    { "denuncia": "Chora compulsivamente há dias, mas foi visto, entre um soluço e outro, distribuindo panfletos contra a Câmara na calada da noite.", "pergunta": "O choro é constante, mas a atividade noturna não combina com desespero. Explique-se.", "resposta": "Ninguém revista homens como eu, doutor." }
+    { "denuncia": "Chora compulsivamente há dias, mas foi visto, entre um soluço e outro, distribuindo panfletos contra a Câmara na calada da noite.", "pergunta": "O choro é constante, mas a atividade noturna não combina com desespero. Explique-se.", "resposta": "Ninguém revista pessoas como eu, doutor." }
   ],
 
   "pool_agressivo": [
@@ -47,11 +47,11 @@
     { "denuncia": "Derrubou o carrinho de um vendedor de pão, espalhando tudo pela rua.", "pergunta": "Destruir o sustento de alguém por causa de um carrinho de pão?", "resposta": "O produto era de má qualidade, doutor." },
     { "denuncia": "Chutou o portão da fazenda até quebrar a dobradiça, por estar 'rangendo demais'.", "pergunta": "Violência contra um portão?", "resposta": "Range há meses, não há quem aguente." },
     { "denuncia": "Jogou uma cadeira contra a parede da venda ao saber que o fiado tinha limite.", "pergunta": "Reação desproporcional a uma simples regra comercial?", "resposta": "Limite é palavra pra quem se conforma, doutor." },
-    { "denuncia": "Espancou um espelho de mão até quebrá-lo contra a parede.", "pergunta": "Um espelho o ofendeu?", "resposta": "Não pedi pela verdade que ele me mostra." },
-    { "denuncia": "Atirou um sapato contra o relógio da praça.", "pergunta": "Agressão a um relógio público?", "resposta": "Está sempre dez minutos adiantado.." },
+    { "denuncia": "Espancou um espelho de mão até quebrá-lo contra a parede.", "pergunta": "Um espelho o ofendeu?", "resposta": "Não pedi pela verdade." },
+    { "denuncia": "Atirou um sapato contra o relógio da praça.", "pergunta": "Agressão a um relógio público?", "resposta": "Está sempre dez minutos adiantado." },
     { "denuncia": "Quebrou as próprias lentes a socos, dizendo que 'distorciam o mundo'.", "pergunta": "Agressão contra o próprio instrumento?", "resposta": "Não sou obrigado a viver em mentiras." },
     { "denuncia": "Agrediu o padeiro com um tapa no rosto ao ver o pão do dia sobre o balcão.", "pergunta": "Uma pessoa apanha por causa de pão. O que houve, exatamente?", "resposta": "A receita mudou, doutor. Não ficou mais igual à que minha família fazia. Morreu há um mês quem fazia esse pão em casa, e aquele era a última coisa que ainda tinha o gosto de família." },
-    { "denuncia": "Quebrou a cadeira e chutou a mesa da própria casa, aos gritos, na frente de duas testemunhas.", "pergunta": "O relato descreve fúria descontrolada. É isso que se sentiu?", "resposta": "Não foi fúria, doutor. Ouvi um barulho na janela e entrei em pânico. Quebrei tudo tentando me defender de algo que, quando fui ver, não era nada na verdade." }
+    { "denuncia": "Quebrou a cadeira e chutou a mesa da própria casa, aos gritos, na frente de duas testemunhas.", "pergunta": "O relato descreve fúria descontrolada. É isso que se sentiu?", "resposta": "Não foi fúria, doutor. Ouvi um barulho na janela e entrei em pânico." }
   ],
 
   "pool_alegre": [
@@ -64,7 +64,7 @@
     { "denuncia": "Ri descontroladamente ao contar a própria expulsão da escola, décadas atrás.", "pergunta": "Ainda rir de uma expulsão de tantos anos?", "resposta": "Foi a última vez que me diverti verdadeiramente." },
     { "denuncia": "Riu no funeral do próprio cão.", "pergunta": "Riso no funeral do seu melhor amigo?", "resposta": "Estava me lembrando o quanto me divertia com ele." },
     { "denuncia": "Ri ao ser informado de que perdeu o emprego na oficina.", "pergunta": "Perder o sustento não preocupa?", "resposta": "Finalmente vou ter tempo, doutor!" },
-    { "denuncia": "Ri sempre que alguém menciona a palavra 'abacaxi', mesmo em conversas sérias.", "pergunta": "O que te diverte tanto assim?", "resposta": "Me lembrei de uma propriedade da fruta, se é que me entende." },
+    { "denuncia": "Ri sempre que alguém menciona a palavra 'abacaxi', mesmo em conversas sérias.", "pergunta": "O que te diverte tanto assim?", "resposta": "Me lembrei de uma propriedade da fruta." },
     { "denuncia": "Riu descontroladamente ao ler o atestado de óbito do próprio pai.", "pergunta": "Um documento tão grave provocou riso?", "resposta": "A letra do escrivão era muito feia." },
     { "denuncia": "Dá risada debochada sempre que alguém tropeça nas pedras da calçada.", "pergunta": "O tropeço alheio é a fonte de humor?", "resposta": "Qual o problema de me divertir com isso?" },
     { "denuncia": "Ri sempre que menciona o nome de um parente falecido, para espanto dos vizinhos.", "pergunta": "Riso ao falar de quem morreu?", "resposta": "A pessoa ria de tudo em vida. Seria falta de respeito chorar agora." },
@@ -99,13 +99,13 @@
     { "denuncia": "Insiste em anunciar em voz alta cada passo que dá pela rua.", "pergunta": "Por que narrar a própria caminhada?", "resposta": "Se eu não contar, doutor, quem vai saber que passei por aqui?" },
     { "denuncia": "Recolhe pregos tortos da rua e os endireita a martelo, um por um, por horas.", "pergunta": "Reparar pregos alheios como passatempo?", "resposta": "Alguma coisa nessa cidade precisa estar correta, doutor." },
     { "denuncia": "Faz reverência a cada cachorro que passa na rua, chamando-os de 'senhor' e 'senhora'.", "pergunta": "Tratar cães como nobreza?", "resposta": "Merecem mais respeito que muita gente." },
-    { "denuncia": "Guarda um caderno onde anota o humor exato do céu todos os dias, com desenhos.", "pergunta": "Registrar o humor do céu?", "resposta": "Foi me dado a benção de compreender os sentimentos dos astros." },
+    { "denuncia": "Guarda um caderno onde anota o humor exato do céu todos os dias, com desenhos.", "pergunta": "Registrar o humor do céu?", "resposta": "Foi-me dada a bênção de compreender os sentimentos dos astros." },
     { "denuncia": "Só bebe água de copo virado, deixando o líquido escorrer pela lateral até a boca.", "pergunta": "Por que complicar algo tão simples quanto beber água?", "resposta": "As coisas fáceis da vida já entediaram, doutor." },
     { "denuncia": "Recusa-se a fechar totalmente qualquer porta, deixando sempre uma fresta 'para o ar circular ideias'.", "pergunta": "Ideias precisam de ventilação?", "resposta": "Ideia presa apodrece igual comida, doutor." },
     { "denuncia": "Escreve o próprio nome em tudo que possui, inclusive nas próprias unhas.", "pergunta": "Assinar até as unhas?", "resposta": "Não quero correr o risco de esquecer quem sou, doutor." },
     { "denuncia": "Anda sempre com um prego no bolso, 'para o caso do mundo precisar de conserto urgente'.", "pergunta": "Carregar ferramenta de conserto o tempo todo?", "resposta": "Nunca se sabe quando algo vai desmoronar, doutor." },
     { "denuncia": "Insiste em caminhar sempre atrás de todo mundo na rua, nunca ao lado ou à frente, e recusa qualquer lugar de destaque em festas ou filas.", "pergunta": "Essa recusa extrema de qualquer posição de destaque — é excentricidade ou algo mais?", "resposta": "Não é frescura, doutor. Simplesmente acho que não mereço andar na frente de ninguém." },
-    { "denuncia": "Insiste em andar sempre com um sapato de cada cor, alegando 'seguir uma regra pessoal e sagrada'.", "pergunta": "Uma regra sobre calçados desencontrados soa arbitrária. Qual é o motivo real?", "resposta": "Em verdade, é um código para minha seita doutor, assim nos reconhecemos!." }
+    { "denuncia": "Insiste em andar sempre com um sapato de cada cor, alegando 'seguir uma regra pessoal e sagrada'.", "pergunta": "Uma regra sobre calçados desencontrados soa arbitrária. Qual é o motivo real?", "resposta": "Em verdade, é um código para minha seita doutor, assim nos reconhecemos!" }
   ],
 
   "pool_vaidoso": [
@@ -147,7 +147,7 @@
   "pool_rebelde": [
     { "denuncia": "Recusa-se a chamar qualquer autoridade de 'senhor', dirigindo-se a todos pelo primeiro nome.", "pergunta": "Falta de respeito aos títulos?", "resposta": "Qual o problema de ser chamado pelo nome?" },
     { "denuncia": "Organizou uma fila ao contrário na porta do cartório.", "pergunta": "Subverter a fila por quê?", "resposta": "Ajudar as pessoas a questionarem as ordens." },
-    { "denuncia": "Recusa-se a pagar impostos, entregando em vez disso um poema sobre 'a tirania dos números'.", "pergunta": "Poesia como forma de pagamento?", "resposta": "Pedro, que se gaba de sua educação, deve preferir minha arte do que meu dinheiro." },
+    { "denuncia": "Recusa-se a pagar impostos, entregando em vez disso um poema sobre 'a tirania dos números'.", "pergunta": "Poesia como forma de pagamento?", "resposta": "Pedro, que se gaba de sua educação, deve preferir minha arte a meu dinheiro." },
     { "denuncia": "Riscou a palavra 'propriedade' de todos os documentos encontrados na Câmara.", "pergunta": "Vandalismo contra registros oficiais?", "resposta": "Chama-se correção." },
     { "denuncia": "Recusa-se a tirar o chapéu diante do retrato do Imperador.", "pergunta": "Desrespeito à imagem de Sua Majestade?", "resposta": "Guardo o chapéu para quem realmente precisa." },
     { "denuncia": "Distribuiu sementes gratuitamente no terreno baldio da Prefeitura'.", "pergunta": "Invadir propriedade pública para plantar?", "resposta": "A terra não pertence a nenhum homem." },
@@ -176,7 +176,7 @@
     { "denuncia": "Registra num caderno a temperatura do dia, mesmo sem instrução ou pedido de ninguém.", "pergunta": "Por que anotar algo que não interessa profissionalmente?", "resposta": "Gosto de saber o que esperar, doutor." },
     { "denuncia": "Nunca discutiu com o cônjuge em vinte anos de casamento, segundo relatos dos vizinhos.", "pergunta": "Nenhuma discussão em vinte anos é comum?", "resposta": "Amo muito quem escolhi, então sabemos conversar." },
     { "denuncia": "Cumpre todas as ordens recebidas sem questionar, mesmo quando contraditórias entre si.", "pergunta": "Nunca questiona uma ordem, mesmo quando não faz sentido?", "resposta": "Questionar é trabalho de quem manda, doutor." },
-    { "denuncia": "É, segundo todos os vizinhos, a pessoa 'mais normal e equilibrada' de toda Minas.", "pergunta": "Uma ausência tão completa de reação emocional não parece incomum?", "resposta": "Aprendi cedo que sentir demais só atrapalha, doutor." },
+    { "denuncia": "É, segundo todos os vizinhos, a pessoa 'mais normal e equilibrada' de todo o Rio.", "pergunta": "Uma ausência tão completa de reação emocional não parece incomum?", "resposta": "Aprendi cedo que sentir demais só atrapalha, doutor." },
     { "denuncia": "Guarda, cuidadosamente catalogado num caderno trancado, o horário exato de entrada e saída de cada vizinho da rua.", "pergunta": "Uma pessoa tão exemplar mantém um registro secreto e detalhado da rotina de todos os vizinhos. Para quê?", "resposta": "Gosto de saber onde cada um está, a cada hora, doutor." }
   ]
 }
