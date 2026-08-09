@@ -1,5 +1,18 @@
-draw_set_color(#1a1a1a);
+tempo_fundo += 0.005;
+
+var _offset_x = sin(tempo_fundo) * 20;
+var _offset_y = cos(tempo_fundo * 0.7) * 15;
+
+var _escala = 0.75; 
+var _x = (TELA_W / 2) + _offset_x;
+var _y = (TELA_H / 2) + _offset_y;
+
+draw_sprite_ext(spr_menu, 0, _x, _y, _escala, _escala, 0, c_white, 1.0);
+
+draw_set_alpha(0.65);
+draw_set_color(c_black);
 draw_rectangle(0, 0, TELA_W, TELA_H, false);
+draw_set_alpha(1.0);
 draw_set_color(c_white);
 
 menu_y = 380; 

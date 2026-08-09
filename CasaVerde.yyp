@@ -246,6 +246,7 @@
     {"id":{"name":"scribble_fallback_bulletpoint","path":"sprites/scribble_fallback_bulletpoint/scribble_fallback_bulletpoint.yy",},},
     {"id":{"name":"spr_botao_carimbo","path":"sprites/spr_botao_carimbo/spr_botao_carimbo.yy",},},
     {"id":{"name":"spr_botao_largo_la_ele","path":"sprites/spr_botao_largo_la_ele/spr_botao_largo_la_ele.yy",},},
+    {"id":{"name":"spr_menu","path":"sprites/spr_menu/spr_menu.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",

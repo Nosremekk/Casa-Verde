@@ -200,5 +200,6 @@
     {"name":"sfx_texto_digita","order":2,"path":"sounds/sfx_texto_digita/sfx_texto_digita.yy",},
     {"name":"scribble_fallback_bulletpoint","order":23,"path":"sprites/scribble_fallback_bulletpoint/scribble_fallback_bulletpoint.yy",},
     {"name":"spr_botao_largo_la_ele","order":1,"path":"sprites/spr_botao_largo_la_ele/spr_botao_largo_la_ele.yy",},
+    {"name":"spr_menu","order":2,"path":"sprites/spr_menu/spr_menu.yy",},
   ],
 }
